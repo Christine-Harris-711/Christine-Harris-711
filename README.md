@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey all, I'm Christine-Harris-711
 
-<!--
-**Christine-Harris-711/Christine-Harris-711** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher. One more refactor.
 
-Here are some ideas to get you started:
+> Howdy, I'm a cloud engineer. Enjoys skiing and home labs. Learning Catalan. 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Enjoys violin and street photography. Weekends are for side projects and long walks.
+
+**What are you working on right now?**
+Building a home lab setup; Learning TypeScript and Elixir; Exploring CLI design.
+
+**What are you interested in?**
+Mostly debugging, Python and APIs.
+
+_Cheers!_
+
+---
+
+_Make it work, make it right, make it fast. — Kent Beck_
